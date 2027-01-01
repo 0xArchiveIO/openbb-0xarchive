@@ -30575,7 +30575,7 @@
           "secret": {
             "type": "string",
             "description": "Signing secret for this endpoint. Every delivery is signed with it, and your receiver verifies the signature against it.",
-            "example": "whsec_6f1c0b2a4d8e5f3a9c7b1e0d2f4a6c8b1d3e5f7a9c0b2d4e6f8a1c3b5d7e9f0a"
+            "example": "whsec_EXAMPLE_ONLY_NOT_A_REAL_SECRET"
           }
         }
       },
@@ -30589,7 +30589,7 @@
           "secret": {
             "type": "string",
             "description": "The new signing secret. The previous one keeps verifying for 24 hours so a receiver can roll over without dropping deliveries.",
-            "example": "whsec_6f1c0b2a4d8e5f3a9c7b1e0d2f4a6c8b1d3e5f7a9c0b2d4e6f8a1c3b5d7e9f0a"
+            "example": "whsec_EXAMPLE_ONLY_NOT_A_REAL_SECRET"
           }
         }
       },
